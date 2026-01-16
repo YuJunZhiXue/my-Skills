@@ -1,0 +1,9 @@
+{
+    "system_restore": {
+        "enabled": true
+    },
+    "logging": {
+        "enabled": true,
+        "path": "../../../../logs"
+    }
+}
